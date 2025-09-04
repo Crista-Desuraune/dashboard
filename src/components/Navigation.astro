@@ -1,0 +1,13 @@
+---
+import data from "../data/navigation.json";
+
+const sideNav = data;
+
+---
+<nav class="flex flex-col gap-4">
+    {sideNav.map((item) => (
+        <a href={item.url} class="inline text-xl focus:text-primary-accent active:text-primary-accent hover:text-primary-accent duration-200 ease-in-out leading-5" aria-label={`Aller à ${item.label}`}>
+            {item.label}
+        </a>
+    ))}
+</nav>

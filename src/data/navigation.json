@@ -1,0 +1,14 @@
+[
+    {
+        "url": "/",
+        "label": "Home"
+    },
+    {
+        "url": "/transactions",
+        "label": "Transactions"
+    },
+    {
+        "url": "/clients",
+        "label": "Clients"
+    }
+]

@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+    /* Fonts */
+    --font-heading: 'Jacques Francois', serif;
+    --font-base: 'Roboto Mono Variable', monospace;
+  
+    /* Colors */
+    --color-primary: #274C77;
+    --color-primary-accent: #A3CEF1;
+    --color-primary-foreground: var(--color-neutral-50);
+
+    --color-secondary: #6096BA;
+    --color-secondary-accent: #E7ECEF;
+    --color-secondary-foreground: var(--color-neutral-900);
+  
+    --color-background: var(--color-neutral-50);
+    --color-background-dark: #080B0F;
+
+    --color-neutral: #8B8C89;
+  
+    --color-foreground: var(--color-neutral-900);
+    --color-foreground-light: #DAD8D8;
+}
