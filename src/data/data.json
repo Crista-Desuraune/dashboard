@@ -1,84 +1,243 @@
 {
     "tableau":[
-    {
-        "date": "27/08/25",
-        "id": "1",
-        "client": "John Doe",
-        "montant": "150.00",
-        "status": "Completed",
-        "mode": "card"
-    },
-    {
-        "date": "28/08/25",
-        "id": "2",
-        "client": "Nicolas Dutertre",
-        "montant": "10.00",
-        "status": "Completed",
-        "mode": "card"
-    },
-    {
-        "date": "29/08/25",
-        "id": "3",
-        "client": "Anas Haddane",
-        "montant": "30.00",
-        "status": "Completed",
-        "mode": "transfer"
-    },
-    {
-        "date": "30/08/25",
-        "id": "4",
-        "client": "Tom Fourneaux",
-        "montant": "155.00",
-        "status": "Completed",
-        "mode": "card"
-    },
-    {
-        "date": "01/09/25",
-        "id": "5",
-        "client": "Quentin Samson",
-        "montant": "54.00",
-        "status": "Completed",
-        "mode": "transfer"
-    },
-    {
-        "date": "30/08/25",
-        "id": "6",
-        "client": "Nino Rameaux",
-        "montant": "155.00",
-        "status": "Completed",
-        "mode": "card"
-    },
-    {
-        "date": "30/08/25",
-        "id": "7",
-        "client": "Crista Desuraune",
-        "montant": "1.00",
-        "status": "Completed",
-        "mode": "card"
-    },
-    {
-        "date": "30/08/25",
-        "id": "8",
-        "client": "Gabriel Mockers",
-        "montant": "15.00",
-        "status": "Completed",
-        "mode": "card"
-    },
-    {
-        "date": "30/08/25",
-        "id": "9",
-        "client": "Dylan",
-        "montant": "60.00",
-        "status": "Completed",
-        "mode": "card"
-    },
-    {
-        "date": "30/08/25",
-        "id": "10",
-        "client": "Hugo",
-        "montant": "46.00",
-        "status": "Completed",
-        "mode": "card"
-    }
-]
+        {
+            "date": "27/08/25",
+            "id": "1",
+            "client": "John Doe",
+            "montant": "150.00",
+            "status": "Completed",
+            "mode": "card"
+        },
+        {
+            "date": "28/08/25",
+            "id": "2",
+            "client": "Nicolas Dutertre",
+            "montant": "10.00",
+            "status": "Completed",
+            "mode": "card"
+        },
+        {
+            "date": "29/08/25",
+            "id": "3",
+            "client": "Anas Haddane",
+            "montant": "30.00",
+            "status": "Completed",
+            "mode": "transfer"
+        },
+        {
+            "date": "30/08/25",
+            "id": "4",
+            "client": "Tom Fourneaux",
+            "montant": "155.00",
+            "status": "Completed",
+            "mode": "card"
+        },
+        {
+            "date": "01/09/25",
+            "id": "5",
+            "client": "Quentin Samson",
+            "montant": "54.00",
+            "status": "Completed",
+            "mode": "transfer"
+        },
+        {
+            "date": "30/08/25",
+            "id": "6",
+            "client": "Nino Rameaux",
+            "montant": "155.00",
+            "status": "Completed",
+            "mode": "card"
+        },
+        {
+            "date": "30/08/25",
+            "id": "7",
+            "client": "Crista Desuraune",
+            "montant": "1.00",
+            "status": "Completed",
+            "mode": "card"
+        },
+        {
+            "date": "30/08/25",
+            "id": "8",
+            "client": "Gabriel Mockers",
+            "montant": "15.00",
+            "status": "Completed",
+            "mode": "card"
+        },
+        {
+            "date": "30/08/25",
+            "id": "9",
+            "client": "Dylan",
+            "montant": "60.00",
+            "status": "Completed",
+            "mode": "card"
+        },
+        {
+            "date": "30/08/25",
+            "id": "10",
+            "client": "Hugo",
+            "montant": "46.00",
+            "status": "Completed",
+            "mode": "card"
+        }
+    ],
+    "revenus": [
+        {
+            "date": "27/08/25",
+            "montant": 150
+        },
+        {
+            "date": "28/08/25",
+            "montant": 10
+        },
+        {
+            "date": "29/08/25",
+            "montant": 30
+        },
+        {
+            "date": "30/08/25",
+            "montant": 155
+        },
+        {
+            "date": "01/09/25",
+            "montant": 54
+        },
+        {
+            "date": "02/09/25",
+            "montant": 155
+        },
+        {
+            "date": "03/09/25",
+            "montant": 1
+        },
+        {
+            "date": "04/09/25",
+            "montant": 15
+        },
+        {
+            "date": "05/09/25",
+            "montant": 60
+        },
+        {
+            "date": "06/09/25",
+            "montant": 46
+        },
+        {
+            "date": "07/09/25",
+            "montant": 200
+        },
+        {
+            "date": "08/09/25",
+            "montant": 75
+        },
+        {
+            "date": "09/09/25",
+            "montant": 90
+        },
+        {
+            "date": "10/09/25",
+            "montant": 120
+        },
+        {
+            "date": "11/09/25",
+            "montant": 60
+        },
+        {
+            "date": "12/09/25",
+            "montant": 80
+        },
+        {
+            "date": "13/09/25",
+            "montant": 110
+        },
+        {
+            "date": "14/09/25",
+            "montant": 95
+        },
+        {
+            "date": "15/09/25",
+            "montant": 130
+        },
+        {
+            "date": "16/09/25",
+            "montant": 70
+        },
+        {
+            "date": "17/09/25",
+            "montant": 85
+        },
+        {
+            "date": "18/09/25",
+            "montant": 140
+        },
+        {
+            "date": "19/09/25",
+            "montant": 50
+        },
+        {
+            "date": "20/09/25",
+            "montant": 160
+        },
+        {
+            "date": "21/09/25",
+            "montant": 45
+        },
+        {
+            "date": "22/09/25",
+            "montant": 100
+        },
+        {
+            "date": "23/09/25",
+            "montant": 115
+        },
+        {
+            "date": "24/09/25",
+            "montant": 55
+        },
+        {
+            "date": "25/09/25",
+            "montant":25
+        },
+        {
+            "date": "26/09/25",
+            "montant": 135
+        },
+        {
+            "date": "27/09/25",
+            "montant": 145
+        }
+    ],
+    "donuts":[
+        {
+            "part":15,
+            "name":"RnB"
+        },
+        {
+            "part": 35,
+            "name":"Pop"
+        },
+        {
+            "part": 10,
+            "name":"Rap"
+        },
+        {
+            "part": 20,
+            "name": "Rock"
+        },
+        {
+            "part": 5,
+            "name":"Métal"
+        },
+        {
+            "part": 15,
+            "name":"Jazz"
+        }
+        
+    ],
+    "columns":[
+        {
+            "abonnement":12
+    
+        }
+    ]
 }
