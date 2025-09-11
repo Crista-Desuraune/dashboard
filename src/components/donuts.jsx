@@ -5,7 +5,7 @@ const donnees = data.donuts;
 
 export default function Donuts() {
     return (
-        <div style={{ width: '100%', height: 200 }}>
+        <div style={{ width: '100%', height: 200, marginTop : 80 }}>
             <h2 className='text-xl py-3'>Part de style musical écouté (sur 100%)</h2>
             <ResponsiveContainer width="100%" height="100%">
                 <PieChart width={400} height={400} margin={{

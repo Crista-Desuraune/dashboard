@@ -236,8 +236,36 @@
     ],
     "columns":[
         {
-            "abonnement":12
-    
+            "semaine":"Du 28/07 au 03/08",
+            "clients": 20
+        },
+        {
+            "semaine":"Du 04/08 au 10/08",
+            "clients": 40
+        },
+        {
+            "semaine":"Du 11/08 au 17/08",
+            "clients": 90
+        },
+        {
+            "semaine":"Du 18/08 au 24/08",
+            "clients": 150
+        },
+        {
+            "semaine":"Du 25/08 au 31/08",
+            "clients": 210
+        },
+        {
+            "semaine":"Du 01/09 au 07/09",
+            "clients": 300
+        },
+        {
+            "semaine":"Du 08/09 au 14/09",
+            "clients": 450
+        },
+        {
+            "semaine": "Du 15/09 au 21/09",
+            "clients": 580
         }
     ]
 }

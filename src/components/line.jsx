@@ -6,7 +6,7 @@ const donnees = data.revenus;
 export default function LineCharts() {
 
   return (
-    <div style={{ width: '100%', height: 300 }}>
+    <div style={{ width: '100%', height: 300, marginTop : 80 }}>
       <h2 className='text-xl py-3'>Revenus par jour (30 derniers jours)</h2>
       <ResponsiveContainer width="100%" height="100%">
         <LineChart
