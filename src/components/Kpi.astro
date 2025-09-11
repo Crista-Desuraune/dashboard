@@ -2,11 +2,12 @@
 const { title, value, change } = Astro.props;
 ---
 <article>
-    <div class="bg-primary-accent p-4 rounded-lg shadow-md">
+    <div class="bg-primary-accent dark:bg-secondary dark:text-foreground p-8 pt-6 flex flex-col gap-4 rounded-lg shadow-xl shadox-primary/50 size-auto lg:max-w-64">
         <div class="flex justify-between items-center mb-2">
             <h3 class="text-lg">{title}</h3>   
-            <p class="text-base">{change}</p>
+            <p class="text-base text-red-700
+            ">{change}</p>
         </div>
-        <p class="text-base">{value}</p>
+        <p class="text-2xl">{value}</p>
     </div>
 </article>

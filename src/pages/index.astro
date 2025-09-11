@@ -4,12 +4,25 @@ import Layout from '../layouts/Layout.astro';
 import LineCharts from '../components/line.jsx';
 import Donuts from '../components/donuts.jsx';
 import BarColumn from '../components/bar.jsx';
+import Kpi from '../components/Kpi.astro';
+import data from '../data/data.json';
+
+const donneesKpi= data.kpi;
 ---
 
-<Layout>
-    <LineCharts client:load/>
-    <Donuts client:load/>
-    <BarColumn client:load/>
-	
+<Layout> 
+    <h1 class="text-3xl font-bold mb-6">Tableau de bord</h1>
+    <div class="lg:flex gap-12 flex-wrap block">
+        <div class="flex flex-col gap-4">
+            {donneesKpi.map((item) => (
+                <Kpi title={item.title} change={item.change} value={item.value}/>
+            ))}
+        </div>
+        <div class="w-auto">
+            <LineCharts client:load/>
+            <Donuts client:load/>
+            <BarColumn client:load/>
+        </div>
+    </div>
 </Layout>
 

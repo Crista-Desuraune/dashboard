@@ -237,35 +237,145 @@
     "columns":[
         {
             "semaine":"Du 28/07 au 03/08",
-            "clients": 20
+            "abonnements": 20
         },
         {
             "semaine":"Du 04/08 au 10/08",
-            "clients": 40
+            "abonnements": 40
         },
         {
             "semaine":"Du 11/08 au 17/08",
-            "clients": 90
+            "abonnements": 90
         },
         {
             "semaine":"Du 18/08 au 24/08",
-            "clients": 150
+            "abonnements": 150
         },
         {
             "semaine":"Du 25/08 au 31/08",
-            "clients": 210
+            "abonnements": 210
         },
         {
             "semaine":"Du 01/09 au 07/09",
-            "clients": 300
+            "abonnements": 300
         },
         {
             "semaine":"Du 08/09 au 14/09",
-            "clients": 450
+            "abonnements": 450
         },
         {
             "semaine": "Du 15/09 au 21/09",
-            "clients": 580
+            "abonnements": 580
         }
-    ]
-}
+    ],
+    "kpi":[
+        {
+            "title":"Écoute Mensuel Récurrent",
+            "value":"5 430 h",
+            "change":"+12%"
+        },
+        {
+            "title":"Chiffre du jour",
+            "value":"574 €",
+            "change":"+8%"
+        },
+        {
+            "title":"Revenus 30 derniers jours",
+            "value":"3736 €",
+            "change":"+0.5%"
+        },
+        {
+            "title":"Taux d'écoute du jour",
+            "value":"511h43",
+            "change":"-2%"
+        },
+        {
+            "title":"Nombre d’abonnements",
+            "value":"320",
+            "change":"+20%"
+        }
+    ],
+    "clients": {
+        "title":[
+            {
+                "id": "Id",
+                "name": "Nom",
+                "email": "E-mail",
+                "type": "Type d'abonnement",
+                "anciennete": "Ancienneté"
+            }],
+        "contenu":[
+            {
+                "id": "1",
+                "name": "John Doe",
+                "email": "john@gmail.com",
+                "type": "Premium",
+                "anciennete": "2 ans"
+            },
+            {
+                "id": "2",
+                "name": "Nicolas Dutertre",
+                "email": "nicolas@gmail.com",
+                "type": "Normal",
+                "anciennete": "1 an"
+            },
+            {
+                "id": "3",
+                "name": "Anas Haddane",
+                "email": "anas@gmail.com",
+                "type": "Normal",
+                "anciennete": "3 mois"
+            },
+            {
+                "id": "4",
+                "name": "Tom Fourneaux",
+                "email": "tom@gmail.com",
+                "type": "Premium",
+                "anciennete": "3 ans"
+            },
+            {
+                "id": "5",
+                "name": "Quentin Samson",
+                "email": "quentin@gmail.com",
+                "type": "Premium",
+                "anciennete": "3 jours"
+            },
+            {
+                "id": "6",
+                "name": "Nino Rameaux",
+                "email": "nino@gmail.com",
+                "type": "Normal",
+                "anciennete": "11 mois"
+            },
+            {
+                "id": "7",
+                "name": "Crista Desuraune",
+                "email": "crista@gmail.com",
+                "type": "Premium",
+                "anciennete": "1 an"
+            },
+            {
+                "id": "8",
+                "name": "Gabriel Mockers",
+                "email": "gabriel@gmail.com",
+                "type": "Normal",
+                "anciennete": "1 an"
+            },
+            {
+                "id": "9",
+                "name": "Dylan",
+                "email": "dylan@gmail.com",
+                "type": "Normal",
+                "anciennete": "10 ans"
+            },
+            {
+                "id": "10",
+                "name": "Hugo",
+                "email": "hugo@gmail.com",
+                "type": "Premium",
+                "anciennete": "7 mois"
+            }
+        ]
+        
+    }
+    }

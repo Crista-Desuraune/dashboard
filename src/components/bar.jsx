@@ -5,11 +5,11 @@ const donnees = data.columns;
 
 export default function BarColumn() {
   return (
-    <div style={{ width: '100%', height: 300 , marginTop : 80}}>
-      <h2 className='text-xl py-3'>Nouveaux clients par semaine (8 dernières semaines)</h2>
+    <div className='z-10' style={{ width: '100%', height: 300 , marginTop : 80, marginBottom : 80}}>
+      <h2 className='text-xl py-3'>Nouveaux abonnements par semaine (8 dernières semaines)</h2>
       <ResponsiveContainer width="100%" height="100%">
         <BarChart
-          width={300}
+          width='100%'
           height={300}
           data={donnees}
           margin={{
@@ -24,7 +24,7 @@ export default function BarColumn() {
           <YAxis />
           <Tooltip />
           <Legend />
-          <Bar dataKey="clients" fill="#6096BA" activeBar={<Rectangle fill="#E7ECEF" stroke="#8B8C89" />} />
+          <Bar dataKey="abonnements" fill="#6096BA" activeBar={<Rectangle fill="#E7ECEF" stroke="#8B8C89" />} />
         </BarChart>
       </ResponsiveContainer>
     </div>

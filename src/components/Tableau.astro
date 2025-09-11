@@ -14,7 +14,7 @@ const tableau = data.tableau;
     </div>
     <div class="flex flex-col">
         {tableau.map((item) => (
-            <div class="grid grid-cols-6 text-center">
+            <div id="panneau" class="grid grid-cols-6 text-center hover:bg-secondary-accent">
                 <p class="border border-foreground/70 py-3  items-center">{item.date}</p>
                 <p class="border border-foreground/70 py-3  ">{item.id}</p>
                 <p class="border border-foreground/70 py-3 ">{item.client}</p>
@@ -24,7 +24,4 @@ const tableau = data.tableau;
             </div>
         ))}
     </div>
-    <script>
-
-    </script>
 </section>

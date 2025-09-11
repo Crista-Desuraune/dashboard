@@ -1,16 +1,21 @@
 ---
+import DarkMode from "./DarkMode.astro";
 import Navigation from "./Navigation.astro";
 
 ---
-<div class="h-screen fixed top-0 left-0 bg-primary text-primary-foreground foreground w-60 p-5 pt-10">
-    <div class="flex gap-4 mb-10">
+<div class="lg:block lg:h-screen max-lg:w-screen fixed top-0 left-0 bg-primary text-primary-foreground w-60 p-5 lg:pt-10 z-0">
+    <div class="lg:flex hidden gap-4 mb-10">
         <div class="rounded-full w-16 h-16 bg-secondary">
             <img class="rounded-full w-16 h-16" src="/images/avatar.png" alt="avatar" title="photo de profil">
         </div>
         <p class="text-xl self-center">Utilisateur</p>
     </div>
+    <div class="flex lg:block justify-between items-center">
+        <Navigation />
+        <div class="content-center lg:absolute lg:bottom-10  w-8 h-8 hover:cursor-pointer hover:opacity-70">
+            <DarkMode />
+        </div>
+        <img src="/images/reglages.png" alt="paramètres" class="text-primary-foreground lg:absolute lg:bottom-10 lg:right-10 w-8 h-8 hover:cursor-pointer hover:opacity-70" title="paramètres"/>
+    </div>
     
-
-    <Navigation />
-    <img src="/images/engrenage.svg" alt="paramètres" class="text-primary-foreground absolute bottom-10 w-10 h-10 hover:cursor-pointer hover:opacity-70" title="paramètres"/>
 </div>

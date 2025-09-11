@@ -4,10 +4,11 @@ import data from "../data/navigation.json";
 const sideNav = data;
 
 ---
-<nav class="flex flex-col gap-4">
-    {sideNav.map((item) => (
-        <a href={item.url} class="inline text-xl focus:text-primary-accent active:text-primary-accent hover:text-primary-accent duration-200 ease-in-out leading-5" aria-label={`Aller à ${item.label}`}>
-            {item.label}
+<nav class="flex lg:flex-col gap-8">
+    {sideNav.map((item) => ( 
+        <a href={item.url} class="flex gap-4 items-center hover:opacity-90 text-xl focus:text-primary-accent active:text-primary-accent hover:text-primary-accent duration-200 ease-in-out leading-5" aria-label={`Aller à ${item.label}`}>
+            <img src={item.icon} alt={`icon-${item.label}`} class="inline w-8 h-8"/>
+            <p class="hidden lg:block">{item.label}</p>
         </a>
     ))}
 </nav>

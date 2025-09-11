@@ -1,6 +1,6 @@
 ---
 ---
-<section class="flex gap-2">
+<section class="lg:flex gap-2">
     <div class="flex flex-col">
         <div class="flex gap-2">
             <div class="px-4 py-1 rounded-xl bg-primary text-primary-foreground mb-3 flex gap-2">
@@ -12,23 +12,23 @@
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down-icon lucide-chevron-down"><path d="m6 9 6 6 6-6"/></svg>
             </div>
         </div>
-        <div class="px-4 py-1 rounded-xl text-foreground  flex gap-2">
-            <p>completed</p>
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-square-check-icon lucide-square-check"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="m9 12 2 2 4-4"/></svg>
-            <p>refunded</p>
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-square-icon lucide-square"><rect width="18" height="18" x="3" y="3" rx="2"/></svg>
-            <p>failed</p>
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-square-icon lucide-square"><rect width="18" height="18" x="3" y="3" rx="2"/></svg>
+        <div class="px-4 py-1 rounded-xl text-foreground dark:text-foreground-light flex gap-2 items-center">
+            <label for="checkbox">completed</label>
+            <input type="checkbox" checked class="accent-primary size-4"/>
+            <label for="checkbox">refunded</label>
+            <input type="checkbox" class="accent-primary size-4"/>
+            <label for="checkbox">failed</label>
+            <input type="checkbox" class="accent-primary size-4"/>
         </div>
-        <div class="px-4 py-1 rounded-xl text-foreground mb-3 flex gap-2">
-            <p>card</p>
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-square-check-icon lucide-square-check"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="m9 12 2 2 4-4"/></svg>
-            <p>transfer</p>
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-square-icon lucide-square"><rect width="18" height="18" x="3" y="3" rx="2"/></svg>
+        <div class="px-4 py-1 rounded-xl text-foreground dark:text-foreground-light mb-3 flex gap-2 items-center">
+            <label for="checkbox">card</label>
+            <input type="checkbox" checked class="accent-primary size-4"/>
+            <label for="checkbox">transfer</label>
+            <input type="checkbox" class="accent-primary size-4"/>
         </div>
     </div>
-    <div class="absolute right-10 px-4 py-1 rounded-xl bg-neutral-200 text-foreground/50 mb-3 flex gap-2">
-        <p>Rechercher</p>
+    <div class="lg:absolute right-10 px-4 py-1 rounded-xl bg-neutral-200 text-foreground/50 mb-3 flex gap-2 items-center">
+        <input type="text" placeholder="Rechercher..." class="px-4 py-1 rounded-xl"/>  
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-scan-search-icon lucide-scan-search"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3"/><path d="m16 16-1.9-1.9"/></svg>
     </div>
 </section>

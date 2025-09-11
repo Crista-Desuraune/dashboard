@@ -1,14 +1,17 @@
 [
     {
         "url": "/",
-        "label": "Accueil"
+        "label": "Accueil",
+        "icon": "/images/accueil.png"
     },
     {
         "url": "/transactions",
-        "label": "Transactions"
+        "label": "Transactions",
+        "icon": "/images/transaction.png"
     },
     {
         "url": "/clients",
-        "label": "Clients"
+        "label": "Clients",
+        "icon": "/images/client.png"
     }
 ]
