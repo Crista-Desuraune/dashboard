@@ -1,0 +1,12 @@
+---
+const { title, value, change } = Astro.props;
+---
+<article>
+    <div class="bg-primary-accent p-4 rounded-lg shadow-md">
+        <div class="flex justify-between items-center mb-2">
+            <h3 class="text-lg">{title}</h3>   
+            <p class="text-base">{change}</p>
+        </div>
+        <p class="text-base">{value}</p>
+    </div>
+</article>

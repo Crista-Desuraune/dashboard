@@ -1,12 +1,15 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { LineChart, Line } from 'recharts';
 
-import Chart from 'chart.js/auto';
+import LineCharts from '../components/line.jsx';
+import Donuts from '../components/donuts.jsx';
+import BarColumn from '../components/bar.jsx';
 ---
 
 <Layout>
-  
+    <LineCharts client:load/>
+    <Donuts client:load/>
+    <BarColumn client:load/>
 	
 </Layout>
 

@@ -3,24 +3,24 @@ import data from "../data/data.json";
 
 const tableau = data.tableau;
 ---
-<section class="border-2 rounded-12 border-foreground/70">
-    <div class="uppercase bg-secondary grid grid-cols-6">
-        <p class="border-1 border-foreground/70 p-3 w-full">date</p>
-        <p class="border-1 border-foreground/70 p-3 w-full">id</p>
-        <p class="border-1 border-foreground/70 p-3 w-full">client</p>
-        <p class="border-1 border-foreground/70 p-3 w-full">montant</p>
-        <p class="border-1 border-foreground/70 p-3 w-full">status</p>
-        <p class="border-1 border-foreground/70 p-3 w-full">mode</p>
+<section class="border-2 rounded-md border-foreground/70 w-auto">
+    <div class="uppercase text-center text-bold text-xl bg-secondary grid grid-cols-6">
+        <p class="border border-foreground/70 py-3 ">date</p>
+        <p class="border border-foreground/70 py-3 ">id</p>
+        <p class="border border-foreground/70 py-3 ">client</p>
+        <p class="border border-foreground/70 py-3 ">montant</p>
+        <p class="border border-foreground/70 py-3 ">status</p>
+        <p class="border border-foreground/70 py-3 ">mode</p>
     </div>
     <div class="flex flex-col">
         {tableau.map((item) => (
-            <div class="grid grid-cols-6 w-auto justify-items-center">
-                <p class="border-1 border-foreground/70 p-3 w-full items-center">{item.date}</p>
-                <p class="border-1 border-foreground/70 p-3 w-full ">{item.id}</p>
-                <p class="border-1 border-foreground/70 p-3 w-full">{item.client}</p>
-                <p class="border-1 border-foreground/70 p-3 w-full">{item.montant}</p>
-                <p class="border-1 border-foreground/70 p-3 w-full">{item.status}</p>
-                <p class="border-1 border-foreground/70 p-3 w-full">{item.mode}</p>
+            <div class="grid grid-cols-6 text-center">
+                <p class="border border-foreground/70 py-3  items-center">{item.date}</p>
+                <p class="border border-foreground/70 py-3  ">{item.id}</p>
+                <p class="border border-foreground/70 py-3 ">{item.client}</p>
+                <p class="border border-foreground/70 py-3 ">{item.montant}</p>
+                <p class="border border-foreground/70 py-3 ">{item.status}</p>
+                <p class="border border-foreground/70 py-3 ">{item.mode}</p>
             </div>
         ))}
     </div>
